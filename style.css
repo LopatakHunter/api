@@ -1,0 +1,82 @@
+/* Reset základních okrajů */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+
+    /* Flexbox pro posunutí patičky dolů */
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Hlavní obsah */
+.content {
+    flex: 1;
+    text-align: center;
+    margin-top: 100px;
+}
+
+/* Nadpis */
+h1 {
+    color: #333;
+}
+
+/* Box s vtipem */
+#joke {
+    font-size: 20px;
+    margin: 20px auto;
+    padding: 15px;
+    background-color: white;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+}
+
+/* Tlačítko */
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #4CAF50;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+/* Patička s citací */
+.citation {
+    font-size: 13px;
+    padding: 15px;
+    background-color: #eaeaea;
+    color: #333;
+}
+
+/* Oddělovací čára */
+.citation hr {
+    border: none;
+    border-top: 1px solid #bbb;
+    margin: 10px 0;
+}
+
+/* Odkaz */
+.citation a {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.citation a:hover {
+    text-decoration: underline;
+}
+
+/* Číslo poznámky */
+sup {
+    font-size: 0.75em;
+}
